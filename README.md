@@ -1,16 +1,25 @@
-## Hi there 👋
+╭──────────────────────────────────────╮
+│                                      │
+│       💜 Oi, eu sou [SEU NOME]!      │
+│                                      │
+│    🎓 Sistemas de Informação         │
+│    💻 Desenvolvedora em formação     │
+│    🌱 Sempre aprendendo algo novo    │
+│                                      │
+╰──────────────────────────────────────╯
 
+💜 Sobre mim
+🎓 Estudante de Sistemas de Informação
+💻 Interessada em desenvolvimento e tecnologia
+🌱 Atualmente aprendendo...
+✨ Construindo projetos e evoluindo um pouco todos os dias
 
-**mariapinholate/mariapinholate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ Tecnologias
+[HTML] [CSS] [JavaScript] [Python] [Git] ...
 
-Here are some ideas to get you started:
+📌 Projetos
+→ Projeto 1
+→ Projeto 2
+→ Projeto 3
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
+📊 GitHub Stats
