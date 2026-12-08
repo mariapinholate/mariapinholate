@@ -38,8 +38,8 @@
 
 <p align="left">
   <a href="https://github.com/mariapinholate"><img src="https://img.shields.io/badge/GITHUB-fe428e?style=for-the-badge&color=rgba(254,66,142,0.25)" /></a>
-  <a href="LINK-DO-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-fe428e?style=for-the-badge&color=rgba(254,66,142,0.25)" />https://www.linkedin.com/in/maria-luiza-pinholate</a>
-  <a href="LINK-DO-INSTAGRAM"><img src="https://img.shields.io/badge/INSTAGRAM-fe428e?style=for-the-badge&color=rgba(254,66,142,0.25)" /></a>
+  <a href="https://www.linkedin.com/in/maria-luiza-pinholate/"><img src="https://img.shields.io/badge/LINKEDIN-fe428e?style=for-the-badge&color=rgba(254,66,142,0.25)" /></a>
+  <a href="http://instagram.com/__.marialz"><img src="https://img.shields.io/badge/INSTAGRAM-fe428e?style=for-the-badge&color=rgba(254,66,142,0.25)" /></a>
 </p>
 
 <h3 align="left">♡ Tech stack</h3>
