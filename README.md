@@ -26,14 +26,15 @@
 </p>
 
 <img align="right" src="./hello-kitty.png" width="200" />
-<h3 align="left">♡ About me</h3>
+<h3 align="left">♡ Sobre mim </h3>
+
 
 <p align="left">
-  Hi there! ♡ I'm an Information Systems student at PUC Minas, currently in my 2nd semester.
-  I'm curious about programming and learning something new every day, one little project at a time.
+  Olá! ♡ Sou estudante de Sistemas de Informação na PUC Minas, atualmente no 2º semestre. Tenho interesse em tecnologia e desenvolvimento de software, estou sempre buscando aprender coisas novas e aprimorar minhas habilidades por meio de estudos e projetos práticos. 
 </p>
 
-<h3 align="left">♡ Contact me</h3>
+
+<h3 align="left">♡ Contatos </h3>
 
 <p align="left">
   <a href="https://github.com/mariapinholate"><img src="https://img.shields.io/badge/GITHUB-fe428e?style=for-the-badge&color=rgba(254,66,142,0.25)" /></a>
