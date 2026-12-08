@@ -30,11 +30,11 @@
 
 
 <p align="left">
-  Olá! ♡ Sou estudante de Sistemas de Informação na PUC Minas, atualmente no 2º semestre. Tenho interesse em tecnologia e desenvolvimento de software, estou sempre buscando aprender coisas novas e aprimorar minhas habilidades por meio de estudos e projetos práticos. 
+  Olá! Sou estudante de Sistemas de Informação na PUC Minas, atualmente no 2º semestre. Tenho interesse em tecnologia e desenvolvimento de software, estou sempre buscando aprender coisas novas e aprimorar minhas habilidades por meio de estudos e projetos práticos. 
 </p>
 
 
-<h3 align="left">♡ Contatos </h3>
+<h3 align="left">♡ Contato </h3>
 
 <p align="left">
   <a href="https://github.com/mariapinholate"><img src="https://img.shields.io/badge/GITHUB-fe428e?style=for-the-badge&color=rgba(254,66,142,0.25)" /></a>
